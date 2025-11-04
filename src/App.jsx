@@ -5,6 +5,9 @@ import './App.css'
 import Button, { ButtonNew } from './Button'
 import ProductCard from './ProductCard'
 import UiLibraryDemo from './UiLibrary'
+import Header from './components/Header'
+import Footer from './components/Footer'
+import Content from './components/Content'
 
 function App() {
 
@@ -49,19 +52,11 @@ function App() {
   return (
    <>
 
-   <UiLibraryDemo/>
-    {/* <p>Cart({cartValue})</p>
-   <Button buttonText={"add to cart"} handleClick={handleClick}/>
-
-
-   {listOfProducts.map((item)=>{
-     return <ProductCard title={item.title} price={item.price} image={item.image}></ProductCard>
-   })} */}
-
-   {/* <ProductCard/> */}
+    <Header/>
+    <Content/>
+    <Footer/>
+    {/* <ResponsiveAppBar/> */}
    
-   {/* <Button buttonText={"proceed to buy"}/>
-   <Button handleClick={handleClick}/> */}
    </>
   )
 }
