@@ -53,7 +53,7 @@ function App() {
    <>
 
     <Header/>
-    <Content/>
+    <Content />
     <Footer/>
     {/* <ResponsiveAppBar/> */}
    

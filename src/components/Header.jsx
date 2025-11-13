@@ -2,6 +2,8 @@ import { AppBar, Box, Button, Menu, MenuItem, Toolbar, Typography } from "@mui/m
 import PersonOutlineIcon from '@mui/icons-material/PersonOutline';
 import LocalMallIcon from '@mui/icons-material/LocalMall';
 import MenuIcon from '@mui/icons-material/Menu';
+import { Link } from "react-router-dom";
+
 
 function Header(){
     return (<>
@@ -11,7 +13,7 @@ function Header(){
 
 
             <Box>
-                <Button style={{background:"white",color:"black"}}>Home</Button>
+                <Button style={{background:"white",color:"black"}}><Link to={"/home"}>Home</Link></Button>
               <Button style={{background:"white",color:"black"}}>About us</Button>
               <Button style={{background:"white",color:"black"}}>Contact</Button>
            
