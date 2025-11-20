@@ -19,7 +19,7 @@ function Content(){
                 
                 
                 }></Route>
-            <Route path="/home" element={<Contact/>}></Route>
+            <Route path="/home" element={<Home/>}></Route>
             <Route path="/aboutus" element={<Aboutus/>}></Route>
             <Route path="/contact" element={<Contact/>}></Route>
 

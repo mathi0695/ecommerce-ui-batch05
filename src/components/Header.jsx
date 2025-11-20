@@ -1,11 +1,14 @@
-import { AppBar, Box, Button, Menu, MenuItem, Toolbar, Typography } from "@mui/material"
+import { AppBar, Badge, Box, Button, Menu, MenuItem, Toolbar, Typography } from "@mui/material"
 import PersonOutlineIcon from '@mui/icons-material/PersonOutline';
 import LocalMallIcon from '@mui/icons-material/LocalMall';
 import MenuIcon from '@mui/icons-material/Menu';
 import { Link } from "react-router-dom";
+import { useContext } from "react";
+import { CounterContext } from "../context/CounterContext";
 
 
 function Header(){
+    let {count} = useContext(CounterContext)
     return (<>
     <AppBar position="static">
         <Toolbar style={{background:"white",display:"flex",justifyContent:"space-between"}}>
@@ -22,7 +25,10 @@ function Header(){
         <Box style={{display:"flex",gap:"26px"}}>
 
             <PersonOutlineIcon style={{color:"black"}}/>
-            <LocalMallIcon style={{background:"white",color:"black"}}/>
+            <Badge badgeContent={count} color="primary" max={count}>
+                    <LocalMallIcon style={{background:"white",color:"black"}}/>
+            </Badge>
+            
             <MenuIcon style={{background:"white",color:"black"}}/>
 
         </Box>

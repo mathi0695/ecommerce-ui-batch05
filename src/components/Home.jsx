@@ -1,5 +1,7 @@
+import ProductCard from "../ProductCard"
+
 function Home(){
-    return(<>Home</>)
+    return(<ProductCard/>)
 }
 
 export default Home

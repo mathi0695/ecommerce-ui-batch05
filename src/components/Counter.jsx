@@ -1,6 +1,7 @@
 import { Box, Button, CircularProgress, Typography } from "@mui/material"
-import { useEffect, useState } from "react"
+import { useContext, useEffect, useState } from "react"
 import ReactDOM from "react-dom"
+import { CounterContext } from "../context/CounterContext"
 
 
 
@@ -27,8 +28,8 @@ function Counter(){
 
 
 
-
-     let [count, setCount] = useState(0)
+        let {count,setCount} = useContext(CounterContext)
+    //  let [count, setCount] = useState(0)
      let [isLoading, setLoading] =useState(false)
 
      let [showWarning,setShowWarning] = useState(false)
