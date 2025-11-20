@@ -3,7 +3,7 @@ import './ProductCard.css'
 function ProductCard({image,title,price}){
     return (
     <div style={{display:"flex",flexDirection:"row",gap:"20px"}}>
-    <img  src={Reactlogo}></img>
+    <img  style={{minWidth:"250px",maxWidth:"250px"}} src={Reactlogo}></img>
     <div>
         <h1>{title}</h1>
     <p>{price}</p>
