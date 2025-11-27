@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useContext, useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
@@ -8,10 +8,14 @@ import UiLibraryDemo from './UiLibrary'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import Content from './components/Content'
+import { CircularProgress } from '@mui/material'
+import Login from './pages/Login'
+import { LoginContext } from './context/LoginContext'
 
 function App() {
 
   let[cartValue,setCartValue]=useState(0)
+  let {isLoggedin} = useContext(LoginContext)
 
        
   // go to database and get list of names
@@ -51,11 +55,12 @@ function App() {
 
   return (
    <>
-
-    <Header/>
+{isLoggedin?<>
+ <Header/>
     <Content />
     <Footer/>
-    {/* <ResponsiveAppBar/> */}
+
+</>:<Login/>}
    
    </>
   )

@@ -28,8 +28,8 @@ function Counter(){
 
 
 
-        let {count,setCount} = useContext(CounterContext)
-    //  let [count, setCount] = useState(0)
+        // let {count,setCount} = useContext(CounterContext)
+     let [count, setCount] = useState(0)
      let [isLoading, setLoading] =useState(false)
 
      let [showWarning,setShowWarning] = useState(false)

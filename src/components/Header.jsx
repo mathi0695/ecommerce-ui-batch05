@@ -5,9 +5,20 @@ import MenuIcon from '@mui/icons-material/Menu';
 import { Link } from "react-router-dom";
 import { useContext } from "react";
 import { CounterContext } from "../context/CounterContext";
+import LogoutIcon from '@mui/icons-material/Logout';
+import { LoginContext } from "../context/LoginContext";
+
 
 
 function Header(){
+
+    let {setLoggedIn}=useContext(LoginContext)
+
+
+    function logout(){
+        localStorage.setItem("isLoggedin",false)
+        setLoggedIn(false)
+    }
     let {count} = useContext(CounterContext)
     return (<>
     <AppBar position="static">
@@ -23,7 +34,7 @@ function Header(){
            </Box>
 
         <Box style={{display:"flex",gap:"26px"}}>
-
+            <LogoutIcon style={{color:"black"}} onClick={logout}/>
             <PersonOutlineIcon style={{color:"black"}}/>
             <Badge badgeContent={count} color="primary" max={count}>
                     <LocalMallIcon style={{background:"white",color:"black"}}/>
